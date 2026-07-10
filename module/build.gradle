@@ -1,0 +1,12 @@
+plugins { id 'com.android.library' }
+
+android {
+    namespace 'dev.dsoter.zygisk'
+    compileSdk 36
+    ndkVersion '27.3.13750724'
+    defaultConfig {
+        minSdk 29
+        externalNativeBuild { ndkBuild { arguments 'NDK_APPLICATION_MK:=jni/Application.mk'; abiFilters 'arm64-v8a' } }
+    }
+    externalNativeBuild { ndkBuild { path 'jni/Android.mk' } }
+}

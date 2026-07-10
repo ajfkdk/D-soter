@@ -1,0 +1,8 @@
+id=d_soter_zygisk
+name=D-Soter Zygisk Forge
+version=0.1.2
+versionCode=3
+author=ajfkdk
+zygisk=true
+description=Inject into com.tencent.soter.soterserver and forge Soter ISoterService AIDL transactions 1..13.
+
